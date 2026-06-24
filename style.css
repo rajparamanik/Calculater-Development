@@ -1,0 +1,97 @@
+/* universal margin and padding */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* body part */
+body{
+    background-color:lightseagreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* my identity */
+.my{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    margin-bottom: 40px;
+    margin-right: 2%;
+}
+
+/* heading part */
+h2{
+    position: absolute;
+    top: 0;
+    margin-top: 4rem;
+    background-color: rgb(13, 105, 139);
+    border-radius: 0.3rem;
+}
+
+/* main container */
+.main-container{
+    margin-top: 10rem;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 2px 2px rgb(14, 14, 14) ;
+}
+
+/* calculate container */
+.CALCULATER{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+/* Display div  */
+.display-ans{
+    height: 4.5rem;
+    width : 100%;
+    display: flex;
+    border: 2px solid rgb(5, 5, 5);
+    border-radius: 1rem;
+    margin-top: 20px;
+    justify-content: end;
+    align-items: center;
+}
+
+/* button container */
+.button-container{
+    display: flex;
+    flex-wrap: wrap;
+    width: 340px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+/* divition and multiplacation set */
+.div,.mul{
+    transform:rotateZ(45deg);
+}
+
+/* operation button */
+button{
+    height: 2.8rem;
+    width: 5rem;
+    margin-top: 3px;
+    margin-left: 3px;
+    border-radius: 0.2rem;
+    border: none;
+    background-color: rgb(167, 222, 222);
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+/* button hover style*/
+button:hover{
+    cursor: pointer;
+    border: 1px solid #081b31;
+    height: 3rem;
+    width: 5.5rem;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULATER</title>
+    <!-- css link -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="my">
+        <h4>Raj Devloper</h4>
+        <h5>@coder:)</h5>
+    </div>
+    <!-- heading -->
+    <h2>Scintific Calculater</h2>
+    <!-- main container -->
+   <div class="main-container">
+        <!-- Calculater container -->
+        <div class="CALCULATER">
+            <!-- Ans div -->
+            <div class="display-ans">
+                <p id="ans">0</p>
+            </div>
+            <!-- button funtion -->
+            <div class="button-container">
+                <button onclick="displayitem('%')">%</button>
+                <button onclick="displayitem('(')">(</button>
+                <button onclick="displayitem(')')">)</button>
+                <button onclick=cleardisplay()>Clear</button>
+                <button onclick="displayitem('^')">^</button>
+                <button onclick="displayitem('^2')">x2</button>
+                <button onclick="displayitem('^3')">x3</button>
+                <button onclick="displayitem('/')">/</button>
+                <button onclick="displayitem('7')">7</button>
+                <button onclick="displayitem('8')">8</button>
+                <button onclick="displayitem('9')">9</button>
+                <button onclick="displayitem('*')"><p class="mul">+</p></button>
+                <button onclick="displayitem('4')">4</button>
+                <button onclick="displayitem('5')">5</button>
+                <button onclick="displayitem('6')">6</button>
+                <button onclick="displayitem('-')">-</button>
+                <button onclick="displayitem('1')">1</button>
+                <button onclick="displayitem('2')">2</button>
+                <button onclick="displayitem('3')">3</button>
+                <button onclick="displayitem('+')">+</button>
+                <button onclick="displayitem('**')">**</button>
+                <button onclick="displayitem('0')">0</button>
+                <button onclick="displayitem('.')">.</button>
+                <button onclick=calculate()>=</button>
+            </div>
+
+        </div>
+
+   </div>
+    <!-- Javascript link -->
+    <script src="/logic.js"></script>
+</body>
+</html>
